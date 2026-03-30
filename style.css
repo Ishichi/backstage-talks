@@ -1,0 +1,158 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 16px;
+    background-color: #e30512;
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch; 
+    box-sizing: border-box;
+    overflow: auto;
+}
+
+.left {
+    flex: 1;
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    text-align: left;
+}
+
+.left h1 {
+    font-weight: bold;
+    font-size: 40px;
+    margin: 0 0 40px 0; 
+}
+
+.left .paragraph {
+    margin-bottom: -310px;
+}
+
+.left .paragraph p {
+    font-weight: bold;
+    font-size: 17px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.left .copyright {
+    font-size: 12px;
+    margin-bottom: -300px;
+}
+
+.left .copyright a {
+    text-decoration: none;
+    color: black;
+}
+
+.left .copyright a:hover,
+.left .copyright a:focus {
+    text-decoration: underline;
+}
+
+.left .policy a {
+    font-weight: bold;
+    font-size: 18px;
+    color: black;
+    text-decoration: none;
+}
+
+.left .policy a:hover,
+.left .policy a:focus {
+    text-decoration: underline;
+}
+
+.middle {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.middle img {
+    width: 430px;
+    height: auto;
+    max-width: 100%;
+    margin-bottom: 10px;
+}
+
+.middle .info a {
+    color: white;
+    text-decoration: none;
+}
+
+.middle .info a:hover,
+.middle .info a:focus {
+    text-decoration: underline;
+}
+
+.right {
+    flex: 1;
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    text-align: right;
+}
+
+.right .header a {
+    text-decoration: none;
+    color: black;
+    margin-bottom: 10px;
+}
+
+.right .header a:hover,
+.right .header a:focus {
+    text-decoration: underline;
+}
+
+.right .navBar {
+    line-height: 30px;
+}
+
+.right .navBar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.right .navBar a {
+    text-decoration: none;
+    color: black;
+}
+
+.right .navBar a:hover,
+.right .navBar a:focus {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    body {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+    
+    .left, .middle, .right {
+        flex: none;
+        width: 100%;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    
+    .left {
+        justify-content: flex-start; 
+    }
+    
+    .right {
+        justify-content: flex-start;
+    }
+    
+    .middle img {
+        width: 100%;
+    }
+}
